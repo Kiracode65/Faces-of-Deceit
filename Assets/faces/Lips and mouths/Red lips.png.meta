@@ -1,10 +1,16 @@
 fileFormatVersion: 2
-guid: 3cd6fdd114dfffb4bb7ab126b969632d
+guid: b6cd6d73070ca0b40926e99e6372b9c3
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -377253227680401024
-    second: eye gif_0
+      213: 3527264897658968984
+    second: Red lips_0
+  - first:
+      213: 5191371984616830598
+    second: Red lips_1
+  - first:
+      213: 4805156139014144901
+    second: Red lips_2
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -165,13 +171,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: eye gif_0
+      name: Red lips_0
       rect:
         serializedVersion: 2
-        x: 30
-        y: 329
-        width: 981
-        height: 524
+        x: 67
+        y: 84
+        width: 264
+        height: 152
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -180,8 +186,52 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0897dbd203ab3caf0800000000000000
-      internalID: -377253227680401024
+      spriteID: 89bdaa57cbc53f030800000000000000
+      internalID: 3527264897658968984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red lips_1
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 152
+        width: 9
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6863000a0557b0840800000000000000
+      internalID: 5191371984616830598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red lips_2
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 84
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583c934bc085fa240800000000000000
+      internalID: 4805156139014144901
       vertices: []
       indices: 
       edges: []
@@ -200,7 +250,9 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      eye gif_0: -377253227680401024
+      Red lips_0: 3527264897658968984
+      Red lips_1: 5191371984616830598
+      Red lips_2: 4805156139014144901
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

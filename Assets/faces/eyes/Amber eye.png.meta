@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: f0371ddb071c0124bb724f965064b82c
+guid: f832412231f7a4d468b5125587395f4e
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 4706259204076911956
-    second: green eyes_0
+      213: 8291725993919085190
+    second: Amber eye_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -165,13 +165,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: green eyes_0
+      name: Amber eye_0
       rect:
         serializedVersion: 2
-        x: 122
-        y: 93
-        width: 197
-        height: 105
+        x: 73
+        y: 7
+        width: 236
+        height: 304
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -180,8 +180,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 45dbaefafcdff4140800000000000000
-      internalID: 4706259204076911956
+      spriteID: 68a7b6a2cd0221370800000000000000
+      internalID: 8291725993919085190
       vertices: []
       indices: 
       edges: []
@@ -200,7 +200,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      green eyes_0: 4706259204076911956
+      Amber eye_0: 8291725993919085190
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

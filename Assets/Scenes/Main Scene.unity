@@ -2890,6 +2890,32 @@ MonoBehaviour:
     assignedValue: 100
   - faceScriptable: {fileID: 11400000, guid: 7661fabea5232834197518956931edfa, type: 2}
     assignedValue: 150
+  - faceScriptable: {fileID: 11400000, guid: 707588d3f44dd554395022aca540625a, type: 2}
+    assignedValue: 40
+  - faceScriptable: {fileID: 11400000, guid: 789df49f1352eda40a3409f882ca49ed, type: 2}
+    assignedValue: 60
+  - faceScriptable: {fileID: 11400000, guid: a8c57299dd43a0a45963262b8eb0892d, type: 2}
+    assignedValue: 80
+  - faceScriptable: {fileID: 11400000, guid: e29c1bf53ba57444bbaa3578c92e65be, type: 2}
+    assignedValue: 100
+  - faceScriptable: {fileID: 11400000, guid: af7fd5fcf78d43b498c24216147cf799, type: 2}
+    assignedValue: 120
+  - faceScriptable: {fileID: 11400000, guid: 66fd388dfefca1041be1b40ce954dc90, type: 2}
+    assignedValue: 150
+  - faceScriptable: {fileID: 11400000, guid: a5c5e1357dbf11e42b7d2f592604cfe0, type: 2}
+    assignedValue: 150
+  - faceScriptable: {fileID: 11400000, guid: 155377f9e50011f4894e7f3897238a0e, type: 2}
+    assignedValue: 50
+  - faceScriptable: {fileID: 11400000, guid: 96afd53313e748041b14f75bd71d0daf, type: 2}
+    assignedValue: 70
+  - faceScriptable: {fileID: 11400000, guid: db8813071257d884f800ac3164b46f12, type: 2}
+    assignedValue: 60
+  - faceScriptable: {fileID: 11400000, guid: 0a758c9ef1c332c4983c5aaf3a714701, type: 2}
+    assignedValue: 100
+  - faceScriptable: {fileID: 11400000, guid: 0917926415688e847b0c9a3ab6a9c5a1, type: 2}
+    assignedValue: 120
+  - faceScriptable: {fileID: 11400000, guid: 7661fabea5232834197518956931edfa, type: 2}
+    assignedValue: 150
 --- !u!1 &899304337
 GameObject:
   m_ObjectHideFlags: 0
@@ -4563,12 +4589,13 @@ MonoBehaviour:
   minTimeBetweenCharacters: 3.5
   maxTimeBetweenCharacters: 5
   possibleRandomCharacters:
-  - {fileID: 11400000, guid: d52a58617503b1744be9a3029a86676d, type: 2}
   - {fileID: 11400000, guid: e9f900b47d9af584c9883a21659788e5, type: 2}
+  - {fileID: 11400000, guid: d52a58617503b1744be9a3029a86676d, type: 2}
   - {fileID: 11400000, guid: 1fe77514dded2af4993338c6ccdab2b1, type: 2}
   - {fileID: 11400000, guid: 9d52f480fb1f79d4d941b0ec5613de1e, type: 2}
   - {fileID: 11400000, guid: f31d5c2645b812242829621d91323586, type: 2}
   - {fileID: 11400000, guid: 824974798c31c27428e1b46776ead42c, type: 2}
+  - {fileID: 11400000, guid: 4c05bd398a2a1954ea22ba5597d2267c, type: 2}
   useFixedCharacters: 1
   revertToRandomAfterwards: 1
   fixedSpawningCharacters:
@@ -4578,6 +4605,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 9d52f480fb1f79d4d941b0ec5613de1e, type: 2}
   - {fileID: 11400000, guid: f31d5c2645b812242829621d91323586, type: 2}
   - {fileID: 11400000, guid: 824974798c31c27428e1b46776ead42c, type: 2}
+  - {fileID: 11400000, guid: 4c05bd398a2a1954ea22ba5597d2267c, type: 2}
   fixedSpawningIndex: 6
 --- !u!1 &1657546038
 GameObject:

@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: c062d83c33642c146bf9a175566d327e
+guid: 2be43520417668449a66644d18ab8b5d
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -7558746928219377678
-    second: blue eyes_0
+      213: -5037536688609756670
+    second: red eye_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -165,13 +165,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: blue eyes_0
+      name: red eye_0
       rect:
         serializedVersion: 2
-        x: 123
-        y: 85
-        width: 198
-        height: 112
+        x: 73
+        y: 7
+        width: 236
+        height: 304
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -180,8 +180,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2ffa86c77bfe91790800000000000000
-      internalID: -7558746928219377678
+      spriteID: 20afa6c5213171ab0800000000000000
+      internalID: -5037536688609756670
       vertices: []
       indices: 
       edges: []
@@ -200,7 +200,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      blue eyes_0: -7558746928219377678
+      red eye_0: -5037536688609756670
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
