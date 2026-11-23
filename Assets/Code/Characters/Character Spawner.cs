@@ -3,6 +3,7 @@ using UnityEngine;
 public class CharacterSpawner : MonoBehaviour
 {
     [SerializeField] private Transform parentToSpawnCharacterInto;
+    [SerializeField] private float timeTillNextSpawn = 0;
     [SerializeField] private float minTimeBetweenCharacters = 5;
     [SerializeField] private float maxTimeBetweenCharacters = 10;
 
@@ -14,9 +15,9 @@ public class CharacterSpawner : MonoBehaviour
     [SerializeField] private CharacterScriptable[] fixedSpawningCharacters;
     [SerializeField] private int fixedSpawningIndex = 0;
 
-    private Character currentChar;
-    private CharacterScriptable currentCharScriptable;
-    private float timeTillNextSpawn = 0;
+    [SerializeField] private Character currentChar;
+    [SerializeField] private CharacterScriptable currentCharScriptable;
+
 
     private void Start()
     {
@@ -25,9 +26,11 @@ public class CharacterSpawner : MonoBehaviour
             useFixedCharacters = SaveData.instance.currentData.usingFixedSpawning;
             fixedSpawningIndex = SaveData.instance.currentData.currentFixedSpawningIndex;
 
-            currentCharScriptable = SaveData.instance.currentData.currentCharacter;
-            if(currentCharScriptable != null)
+       
+            if(SaveData.instance.currentData.currentCharacter != null)
             {
+                Debug.Log("Spawning from save");
+                currentCharScriptable = SaveData.instance.currentData.currentCharacter;
                 SpawnCharacter(currentCharScriptable, SaveData.instance.currentData.currentCharacterStage);
             }
             else
@@ -109,10 +112,17 @@ public class CharacterSpawner : MonoBehaviour
         currentChar = Instantiate(characterInfo.characterPrefab, parentToSpawnCharacterInto);
         currentChar.Initialise(jumpToStage);
         currentChar.onCharacterCompleted.AddListener(OnCharacterCompleted);
+
+        Debug.Log("Spawned character: " + currentChar.name);
     }
 
     private void OnCharacterCompleted()
     {
+        if (SaveData.instance != null && SaveData.instance.hasLoadedData)
+        {
+            SaveData.instance.currentData.currentCharacterStage = 0;
+            SaveData.instance.currentData.currentCharacter = null;
+        }
         if (useFixedCharacters)
         {
             fixedSpawningIndex++;

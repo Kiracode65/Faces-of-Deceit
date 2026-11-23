@@ -1108,7 +1108,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 18.95
+  m_fontSize: 26.5
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -2460,7 +2460,19 @@ MonoBehaviour:
   popup: {fileID: 2009327918}
   onInvalidPrice:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1351699958}
+        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
+        m_MethodName: Play
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: Flash Red
+          m_BoolArgument: 0
+        m_CallState: 2
   onPriceSet:
     m_PersistentCalls:
       m_Calls: []
@@ -3755,6 +3767,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1351699955}
+  - component: {fileID: 1351699958}
   - component: {fileID: 1351699957}
   - component: {fileID: 1351699956}
   m_Layer: 5
@@ -3883,6 +3896,28 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1351699954}
   m_CullTransparentMesh: 1
+--- !u!95 &1351699958
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1351699954}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: f1f979bccbfa4bb44b4cdc3e955f7d8d, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1376295674
 GameObject:
   m_ObjectHideFlags: 0
@@ -4586,6 +4621,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CharacterSpawner
   parentToSpawnCharacterInto: {fileID: 1630161735}
+  timeTillNextSpawn: 0
   minTimeBetweenCharacters: 3.5
   maxTimeBetweenCharacters: 5
   possibleRandomCharacters:
@@ -4607,6 +4643,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 824974798c31c27428e1b46776ead42c, type: 2}
   - {fileID: 11400000, guid: 4c05bd398a2a1954ea22ba5597d2267c, type: 2}
   fixedSpawningIndex: 6
+  currentChar: {fileID: 0}
+  currentCharScriptable: {fileID: 0}
 --- !u!1 &1657546038
 GameObject:
   m_ObjectHideFlags: 0

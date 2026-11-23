@@ -37,7 +37,7 @@ public class FacePriceSetter : MonoBehaviour
 
     public void SetPrice(int price)
     {
-        if (price < minPrice || price > maxPrice)
+        if (price < minPrice || price > maxPrice || price > ScoreManager.instance.score)
         {
             onInvalidPrice.Invoke();
             return;

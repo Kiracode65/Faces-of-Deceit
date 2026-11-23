@@ -6,7 +6,7 @@ public class ScoreManager : MonoBehaviour
 {
     public TMP_Text scoreText;
     public static ScoreManager instance;
-    int score = 0;
+    public int score = 0;
 
     public void Awake()
     {
