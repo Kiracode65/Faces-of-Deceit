@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Events;
 
 public enum FaceAttribute
 {
@@ -20,6 +21,9 @@ public class FaceObject : MonoBehaviour
     private Vector2 offset;
     private float baseZOffset = -5f;
 
+    public UnityEvent<FaceObject> onMouseEnter;
+    public UnityEvent<FaceObject> onMouseExit;
+
     void Update()
     {
         if (dragging)
@@ -28,6 +32,16 @@ public class FaceObject : MonoBehaviour
             transform.position = new Vector3(transform.position.x, transform.position.y, baseZOffset);
             transform.position += new Vector3(offset.x, offset.y);
         }
+    }
+
+    private void OnMouseOver()
+    {
+        onMouseEnter.Invoke(this);
+    }
+
+    private void OnMouseExit()
+    {
+        onMouseExit.Invoke(this);
     }
     private void OnMouseDown()
     {

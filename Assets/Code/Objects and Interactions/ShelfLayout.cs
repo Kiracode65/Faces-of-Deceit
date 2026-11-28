@@ -1,9 +1,13 @@
 using UnityEngine;
+using UnityEngine.Events;
 
 public class ShelfLayout : MonoBehaviour
 {
     [SerializeField] private Transform[] slots;
     [SerializeField] private FaceObject facePrefab;
+    [SerializeField] private FaceDetailsDisplay detailsDisplay;
+
+    private FaceObject currentlySelectedFace = null;
 
     private void Start()
     {
@@ -22,6 +26,8 @@ public class ShelfLayout : MonoBehaviour
         {
             FaceObject newface = Instantiate(facePrefab, slots[i]);
             newface.initialise(faces[i]);
+            newface.onMouseEnter.AddListener(InspectFace);
+            newface.onMouseExit.AddListener(TryCloseInspectionPanel);
         }
     }
 
@@ -35,6 +41,23 @@ public class ShelfLayout : MonoBehaviour
                 face.transform.localPosition = Vector3.zero;
                 break;
             }
+        }
+    }
+
+    private void InspectFace(FaceObject face)
+    {
+        currentlySelectedFace = face;
+        detailsDisplay.DisplayFace(face.FaceDetails);
+        detailsDisplay.gameObject.SetActive(true);
+        detailsDisplay.transform.position = face.transform.position;
+    }
+
+    private void TryCloseInspectionPanel(FaceObject face)
+    {
+        if(face == currentlySelectedFace)
+        {
+            currentlySelectedFace = null;
+            detailsDisplay.gameObject.SetActive(false);
         }
     }
 }
