@@ -80,6 +80,8 @@ public class FacePurchasingCharacter : Character
             Debug.Log("Unhappy Customer");
         }
 
+        InventoryManager.Instance.RemoveFace(face.FaceDetails);
+
         AdvanceStage();
     }
 
