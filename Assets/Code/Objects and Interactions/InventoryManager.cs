@@ -43,4 +43,10 @@ public class InventoryManager : MonoBehaviour
         storedFaces.Add(face);
         if (SaveData.instance != null && SaveData.instance.hasLoadedData) SaveData.instance.currentData.storedFaces = storedFaces.ToArray();
     } 
+
+    public void RemoveFace(storedFace face)
+    {
+        storedFaces.Remove(face);
+        if (SaveData.instance != null && SaveData.instance.hasLoadedData) SaveData.instance.currentData.storedFaces = storedFaces.ToArray();
+    }
 }
