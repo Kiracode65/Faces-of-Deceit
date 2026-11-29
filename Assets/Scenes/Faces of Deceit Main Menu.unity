@@ -1054,8 +1054,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0.00045776367}
-  m_SizeDelta: {x: 0, y: 128.77}
+  m_AnchoredPosition: {x: 0, y: -22.966}
+  m_SizeDelta: {x: 0, y: 174.7}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &538850624
 MonoBehaviour:
@@ -2367,8 +2367,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.0025024, y: -333.12}
-  m_SizeDelta: {x: 1290.4, y: 568.24}
+  m_AnchoredPosition: {x: -1.08, y: -461.76}
+  m_SizeDelta: {x: 1920.52, y: 825.52}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1712256126
 MonoBehaviour:
@@ -2390,12 +2390,21 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Cick and drag on the requested items to serve both rich and poor customers
-    alike.  Value faces based on what you think thei item is worth. \n\nHowever,
-    beware of your finances. Make up the money you need to pay off your rent in 3
-    days.  Or you may have to sell your own face. \n\nMake too many mistakes, and
-    you may be the next victim on the operating table. \n\nGood Luck!\n\n\n---The
-    Rising Hope Party---"
+  m_text: "Serve customers both rich and poor with their requests. The poor will
+    want to sell to you, so make sure you value the item correctly. Too low and they
+    will reject your offer. Too high and you may not have enough money to pay off
+    your rent. Manage both inventory and finances, as both of these are important.
+    \nRich customers will want to buy items off you. Make sure to memorise the attributes
+    of each item you buy as these will be important to the rich customers. Give the
+    right item and you will earn money. Give the wrong item and you earn nothing.\n
+    \nFaces, eyes and lips are all the products you sell. Faces are the most expensive
+    on the market, starting from 400EH (Eurohopes). Lips start from about 70 EH and
+    eyes are the cheapest starting T 20 EH.  These are the baseline prices of these
+    items on the market, so use them to help you vslue items that you wish to buy.
+    If you don't want something, you can reject it. But be warned, if you reject
+    an item, you do not get it and you will lose a customer. \n\nMake enough money
+    to pay off your rent in 3 days, or you may be the next customer selling their
+    face for cash.\n\nBest of luck\n\nThe Rising Hope Party\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -2422,13 +2431,13 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 41.32
-  m_fontSizeBase: 41.32
+  m_fontSize: 33.54
+  m_fontSizeBase: 33.54
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 1
+  m_fontStyle: 3
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 256
   m_textAlignment: 65535
