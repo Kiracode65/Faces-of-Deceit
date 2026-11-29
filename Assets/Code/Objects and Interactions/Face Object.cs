@@ -3,15 +3,6 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
 
-public enum FaceAttribute
-{
-    normal,
-    damaged,
-    young,
-    old,
-    pale,
-    dark,
-}
 public class FaceObject : MonoBehaviour
 {
     public storedFace FaceDetails;

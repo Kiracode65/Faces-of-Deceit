@@ -31,6 +31,13 @@ public class Character : MonoBehaviour
         StartStage(currentStage);
     }
 
+    public void GoToStage(int stage)
+    {
+        currentStage = stage;
+        if (SaveData.instance != null && SaveData.instance.hasLoadedData) SaveData.instance.currentData.currentCharacterStage = currentStage;
+        StartStage(currentStage);
+    }
+
     public virtual void DialogueCompleted()
     {
         AdvanceStage();

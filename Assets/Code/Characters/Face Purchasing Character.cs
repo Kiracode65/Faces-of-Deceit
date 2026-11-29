@@ -32,6 +32,16 @@ public class FacePurchasingCharacter : Character
 
             case 1:
                 canReceiveFace = true;
+
+                DialoguePiece newPiece = entryDialogue.dialoguePieces[0];
+                newPiece.text = "Looking for: ";
+
+                foreach (var item in desiredAttributes)
+                {
+                    newPiece.text += item + ", ";
+                }
+
+                DialogueSystem.instance.StartDialogueOneShot(newPiece);
                 break;
 
             case 2: // has received face
@@ -108,5 +118,10 @@ public class FacePurchasingCharacter : Character
         }
 
         return true;
+    }
+
+    public override void DialogueCompleted()
+    {
+        if(currentStage != 1) base.DialogueCompleted(); // cannot advance while awaiting a face
     }
 }
