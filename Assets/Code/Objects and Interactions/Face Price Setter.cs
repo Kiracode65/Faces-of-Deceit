@@ -12,6 +12,7 @@ public class FacePriceSetter : MonoBehaviour
 
     public UnityEvent onInvalidPrice;
     public UnityEvent<int> onPriceSet;
+    public UnityEvent onItemRejected;
 
     public static FacePriceSetter Instance;
     private void Awake()
