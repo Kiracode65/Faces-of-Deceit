@@ -1035,7 +1035,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &538850623
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1054,8 +1054,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -22.966}
-  m_SizeDelta: {x: 0, y: 174.7}
+  m_AnchoredPosition: {x: 0, y: 0.00091552734}
+  m_SizeDelta: {x: 0, y: 220.63}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &538850624
 MonoBehaviour:
@@ -1338,7 +1338,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.0000038147, y: 363}
+  m_AnchoredPosition: {x: 22, y: 437.04}
   m_SizeDelta: {x: 1290.42, y: 87.6}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &713133082
@@ -2367,8 +2367,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -1.08, y: -461.76}
-  m_SizeDelta: {x: 1920.52, y: 825.52}
+  m_AnchoredPosition: {x: -7.27, y: -466.89}
+  m_SizeDelta: {x: 1905.98, y: 801.29}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1712256126
 MonoBehaviour:
@@ -2394,11 +2394,11 @@ MonoBehaviour:
     want to sell to you, so make sure you value the item correctly. Too low and they
     will reject your offer. Too high and you may not have enough money to pay off
     your rent. Manage both inventory and finances, as both of these are important.
-    \nRich customers will want to buy items off you. Make sure to memorise the attributes
-    of each item you buy as these will be important to the rich customers. Give the
-    right item and you will earn money. Give the wrong item and you earn nothing.\n
-    \nFaces, eyes and lips are all the products you sell. Faces are the most expensive
-    on the market, starting from 400EH (Eurohopes). Lips start from about 70 EH and
+    \nRich customers will want to buy items off you. Hover over an item to see its
+    attributes, which will help you see what a customer wants.. Give the right item
+    and you will earn money. Give the wrong item and you earn nothing.\n \nFaces,
+    eyes and lips are all the products you sell. Faces are the most expensive on
+    the market, starting from 400EH (Eurohopes). Lips start from about 70 EH and
     eyes are the cheapest starting T 20 EH.  These are the baseline prices of these
     items on the market, so use them to help you vslue items that you wish to buy.
     If you don't want something, you can reject it. But be warned, if you reject
@@ -2431,8 +2431,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 33.54
-  m_fontSizeBase: 33.54
+  m_fontSize: 34.68
+  m_fontSizeBase: 34.68
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
