@@ -1491,7 +1491,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.38026392, y: 0.24241683}
   m_AnchorMax: {x: 0.38026392, y: 0.24241683}
-  m_AnchoredPosition: {x: -65.35, y: -11.230003}
+  m_AnchoredPosition: {x: -65.34999, y: -11.230003}
   m_SizeDelta: {x: 691.07, y: 228.78}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &429903387
@@ -5658,8 +5658,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProcedureFadeCanvas
   animator: {fileID: 431233556}
-  waitTime: 1
-  sfxToPlay: {fileID: 8300000, guid: fecf9a3f4d41582488f1b3756431a709, type: 3}
+  sfxToPlay: {fileID: 8300000, guid: 81e062539f5d4a040a98ac001c6d0c16, type: 3}
   onProceedureComplete:
     m_PersistentCalls:
       m_Calls: []
@@ -5675,7 +5674,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0
