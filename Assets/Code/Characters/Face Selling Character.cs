@@ -1,3 +1,4 @@
+using System.Diagnostics.Contracts;
 using UnityEngine;
 using UnityEngine.Events;
 
@@ -6,10 +7,14 @@ public class FaceSellingCharacter : Character
     public FaceScriptable faceToSell;
 
     [SerializeField] private DialogueSegmentScriptable priceRefusalReaction;
+    [SerializeField] private DialogueSegmentScriptable itemRejectedReaction;
+
+    [Space]
     [SerializeField] private DialogueSegmentScriptable lowPriceReaction;
     [SerializeField] private DialogueSegmentScriptable expectedPriceReaction;
     [SerializeField] private DialogueSegmentScriptable highPriceReaction;
 
+    [Space]
     [SerializeField] private DialogueSegmentScriptable endingDialogue;
 
     public UnityEvent onPriceRefused;
@@ -44,11 +49,12 @@ public class FaceSellingCharacter : Character
             case 1:
                 FacePriceSetter.Instance.OpenPopup(faceToSell);
                 FacePriceSetter.Instance.onPriceSet.AddListener(PriceSet);
+                FacePriceSetter.Instance.onItemRejected.AddListener(ItemRejected);
 
                 break;
 
             case 2:
-                if(setPrice < absoluteMinPrice)
+                if(setPrice < absoluteMinPrice) // price was set
                 {
                     DialogueSystem.instance.StartDialogue(priceRefusalReaction);
                     onPriceRefused.Invoke();
@@ -70,12 +76,28 @@ public class FaceSellingCharacter : Character
                 }
                 break;
 
-            case 3:
-                if (setPrice < absoluteMinPrice)
+            case 3: // proceedure
+
+                if (setPrice < absoluteMinPrice) // leaving if the price isnt okay
                 {
                     Destroy(gameObject);
                 }
-                else if (setPrice < minExpectedPrice)
+                else
+                {
+                    ProcedureFadeCanvas canvas = FindAnyObjectByType<ProcedureFadeCanvas>();
+
+                    if(canvas != null)
+                    {
+                        canvas.StartProcedureFade();
+                        canvas.onProceedureComplete.AddListener(AdvanceStage);
+                    }
+                }
+                
+                
+                break;
+
+            case 4:
+               if (setPrice < minExpectedPrice)
                 {
                     DialogueSystem.instance.StartDialogue(endingDialogue);
                     AddFaceToInventory();
@@ -110,6 +132,13 @@ public class FaceSellingCharacter : Character
         setPrice = price;
         FacePriceSetter.Instance.onPriceSet.RemoveListener(PriceSet);
         AdvanceStage();
+    }
+
+    private void ItemRejected()
+    {
+        currentStage = -10;
+        if (SaveData.instance != null && SaveData.instance.hasLoadedData) SaveData.instance.currentData.currentCharacterStage = currentStage;
+        DialogueSystem.instance.StartDialogue(itemRejectedReaction);
     }
 
     private void AddFaceToInventory()

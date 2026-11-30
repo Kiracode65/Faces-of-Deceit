@@ -55,4 +55,10 @@ public class FacePriceSetter : MonoBehaviour
             SetPrice(integerValue);
         }
     }
+
+    public void RejectItem()
+    {
+        onItemRejected.Invoke();
+        popup.SetActive(false);
+    }
 }

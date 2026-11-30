@@ -89,6 +89,15 @@ public class DialogueSystem : MonoBehaviour
 
     }
 
+    public void StartDialogueOneShot(DialoguePiece dialoguePiece, bool canContinue = false)
+    {
+        ToggleDialogueBox(true);
+        characterNameTextField.text = dialoguePiece.characterName;
+        characterSpeechText.StartDisplayTextBySpeed(dialoguePiece.text);
+        continueSkipButton.gameObject.SetActive(false);
+        //continueSkipButtonText.text = "Skip";
+    }
+
     #region Internal Functions
 
     private void DisplayDialoguePiece()
