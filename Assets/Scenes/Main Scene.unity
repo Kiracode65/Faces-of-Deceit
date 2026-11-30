@@ -2934,8 +2934,6 @@ MonoBehaviour:
     assignedValue: 100
   - faceScriptable: {fileID: 11400000, guid: 0917926415688e847b0c9a3ab6a9c5a1, type: 2}
     assignedValue: 120
-  - faceScriptable: {fileID: 11400000, guid: 7661fabea5232834197518956931edfa, type: 2}
-    assignedValue: 150
 --- !u!1 &899304337
 GameObject:
   m_ObjectHideFlags: 0
