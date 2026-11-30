@@ -57,6 +57,7 @@ MonoBehaviour:
       m_Calls: []
   faceToSell: {fileID: 11400000, guid: dcc4a22b0753ec64cb0fbe38a2bdcb66, type: 2}
   priceRefusalReaction: {fileID: 11400000, guid: 4ffe6325b93c26d408e8b37b6c28d7eb, type: 2}
+  itemRejectedReaction: {fileID: 11400000, guid: 77b0f31f15bea6441ab1c9cc40d66650, type: 2}
   lowPriceReaction: {fileID: 11400000, guid: 769bb4790e6f911449fc7bdde92b06f3, type: 2}
   expectedPriceReaction: {fileID: 11400000, guid: f81951a48b914db438923b10cca74f1c, type: 2}
   highPriceReaction: {fileID: 11400000, guid: 0579e80cecc302749901e7b97ff1303e, type: 2}
